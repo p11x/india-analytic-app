@@ -1,0 +1,2334 @@
+{
+  "countries": [
+    {
+      "id": "ind",
+      "name": "India",
+      "code": "IND",
+      "region": "South Asia",
+      "incomeGroup": "Lower middle income",
+      "currency": "INR",
+      "capital": "New Delhi",
+      "population": 1417
+    },
+    {
+      "id": "usa",
+      "name": "United States",
+      "code": "USA",
+      "region": "North America",
+      "incomeGroup": "High income",
+      "currency": "USD",
+      "capital": "Washington, D.C.",
+      "population": 339
+    },
+    {
+      "id": "chn",
+      "name": "China",
+      "code": "CHN",
+      "region": "East Asia",
+      "incomeGroup": "Upper middle income",
+      "currency": "CNY",
+      "capital": "Beijing",
+      "population": 1412
+    },
+    {
+      "id": "deu",
+      "name": "Germany",
+      "code": "DEU",
+      "region": "Europe",
+      "incomeGroup": "High income",
+      "currency": "EUR",
+      "capital": "Berlin",
+      "population": 84
+    },
+    {
+      "id": "jpn",
+      "name": "Japan",
+      "code": "JPN",
+      "region": "East Asia",
+      "incomeGroup": "High income",
+      "currency": "JPY",
+      "capital": "Tokyo",
+      "population": 123
+    },
+    {
+      "id": "gbr",
+      "name": "United Kingdom",
+      "code": "GBR",
+      "region": "Europe",
+      "incomeGroup": "High income",
+      "currency": "GBP",
+      "capital": "London",
+      "population": 68
+    }
+  ],
+  "indicators": [
+    {
+      "id": "gdp_nominal",
+      "name": "GDP (Nominal)",
+      "category": "GDP",
+      "unit": {
+        "short": "B USD",
+        "long": "Billions US Dollars"
+      },
+      "frequency": "annual",
+      "source": "World Bank",
+      "higherIsBetter": true,
+      "color": "#3b82f6",
+      "trend": "growth"
+    },
+    {
+      "id": "gdp_per_capita",
+      "name": "GDP per Capita",
+      "category": "GDP",
+      "unit": {
+        "short": "USD",
+        "long": "US Dollars"
+      },
+      "frequency": "annual",
+      "source": "World Bank",
+      "higherIsBetter": true,
+      "color": "#8b5cf6",
+      "trend": "growth"
+    },
+    {
+      "id": "gdp_growth",
+      "name": "GDP Growth Rate",
+      "category": "GDP",
+      "unit": {
+        "short": "%",
+        "long": "Percentage"
+      },
+      "frequency": "annual",
+      "source": "IMF",
+      "higherIsBetter": true,
+      "color": "#10b981",
+      "trend": "stable"
+    },
+    {
+      "id": "population",
+      "name": "Population",
+      "category": "Population",
+      "unit": {
+        "short": "M",
+        "long": "Millions"
+      },
+      "frequency": "annual",
+      "source": "UN Population Division",
+      "higherIsBetter": false,
+      "color": "#ef4444",
+      "trend": "growth"
+    },
+    {
+      "id": "unemployment",
+      "name": "Unemployment Rate",
+      "category": "Unemployment",
+      "unit": {
+        "short": "%",
+        "long": "Percentage"
+      },
+      "frequency": "annual",
+      "source": "ILO",
+      "higherIsBetter": false,
+      "color": "#f59e0b",
+      "trend": "decline"
+    },
+    {
+      "id": "inflation",
+      "name": "Inflation Rate",
+      "category": "Inflation",
+      "unit": {
+        "short": "%",
+        "long": "Percentage"
+      },
+      "frequency": "annual",
+      "source": "World Bank",
+      "higherIsBetter": false,
+      "color": "#ec4899",
+      "trend": "stable"
+    },
+    {
+      "id": "exports",
+      "name": "Exports of Goods and Services",
+      "category": "Exports",
+      "unit": {
+        "short": "B USD",
+        "long": "Billions US Dollars"
+      },
+      "frequency": "annual",
+      "source": "World Bank",
+      "higherIsBetter": true,
+      "color": "#10b981",
+      "trend": "growth"
+    },
+    {
+      "id": "imports",
+      "name": "Imports of Goods and Services",
+      "category": "Imports",
+      "unit": {
+        "short": "B USD",
+        "long": "Billions US Dollars"
+      },
+      "frequency": "annual",
+      "source": "World Bank",
+      "higherIsBetter": false,
+      "color": "#f97316",
+      "trend": "growth"
+    },
+    {
+      "id": "trade_balance",
+      "name": "Trade Balance",
+      "category": "TradeBalance",
+      "unit": {
+        "short": "B USD",
+        "long": "Billions US Dollars"
+      },
+      "frequency": "annual",
+      "source": "World Bank",
+      "higherIsBetter": true,
+      "color": "#84cc16",
+      "trend": "stable"
+    },
+    {
+      "id": "fdi_inflow",
+      "name": "FDI Inflow",
+      "category": "FDI",
+      "unit": {
+        "short": "B USD",
+        "long": "Billions US Dollars"
+      },
+      "frequency": "annual",
+      "source": "UNCTAD",
+      "higherIsBetter": true,
+      "color": "#06b6d4",
+      "trend": "growth"
+    },
+    {
+      "id": "government_debt",
+      "name": "Government Debt",
+      "category": "GovernmentDebt",
+      "unit": {
+        "short": "%",
+        "long": "Percentage of GDP"
+      },
+      "frequency": "annual",
+      "source": "IMF",
+      "higherIsBetter": false,
+      "color": "#a855f7",
+      "trend": "stable"
+    }
+  ],
+  "data": [
+    {
+      "year": 2026,
+      "value": 7.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2031,
+      "value": 8.5,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2036,
+      "value": 10.1,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2041,
+      "value": 12.0,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2046,
+      "value": 14.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2051,
+      "value": 16.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2056,
+      "value": 19.9,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2061,
+      "value": 23.5,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2066,
+      "value": 27.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2071,
+      "value": 32.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2076,
+      "value": 38.6,
+      "countryCode": "IND",
+      "indicatorId": "gdp_nominal"
+    },
+    {
+      "year": 2026,
+      "value": 42.5,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2031,
+      "value": 58.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2036,
+      "value": 79.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2041,
+      "value": 111.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2046,
+      "value": 156.4,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2051,
+      "value": 217.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2056,
+      "value": 300.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2061,
+      "value": 415.6,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2066,
+      "value": 573.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2071,
+      "value": 789.4,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2076,
+      "value": 1086.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_per_capita"
+    },
+    {
+      "year": 2026,
+      "value": 6.5,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2026,
+      "value": 5.12,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2026,
+      "value": 5.82,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2026,
+      "value": 1427,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2026,
+      "value": -2.5,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2031,
+      "value": 6.3,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2031,
+      "value": 4.98,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2031,
+      "value": 5.41,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2031,
+      "value": 1492,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2031,
+      "value": -2.3,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2036,
+      "value": 6.4,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2036,
+      "value": 4.61,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2036,
+      "value": 5.02,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2036,
+      "value": 1558,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2036,
+      "value": -2.0,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2041,
+      "value": 6.2,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2041,
+      "value": 4.38,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2041,
+      "value": 4.66,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2041,
+      "value": 1623,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2041,
+      "value": -1.8,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2046,
+      "value": 6.1,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2046,
+      "value": 4.19,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2046,
+      "value": 4.33,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2046,
+      "value": 1687,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2046,
+      "value": -1.5,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2051,
+      "value": 6.0,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2051,
+      "value": 4.02,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2051,
+      "value": 4.02,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2051,
+      "value": 1748,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2051,
+      "value": -1.2,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2056,
+      "value": 5.8,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2056,
+      "value": 3.87,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2056,
+      "value": 3.75,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2056,
+      "value": 1807,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2056,
+      "value": -1.0,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2061,
+      "value": 5.7,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2061,
+      "value": 3.75,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2061,
+      "value": 3.49,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2061,
+      "value": 1863,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2061,
+      "value": -0.8,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2066,
+      "value": 5.6,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2066,
+      "value": 3.64,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2066,
+      "value": 3.24,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2066,
+      "value": 1916,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2066,
+      "value": -0.5,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2071,
+      "value": 5.5,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2071,
+      "value": 3.54,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2071,
+      "value": 3.01,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2071,
+      "value": 1966,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2071,
+      "value": -0.3,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2076,
+      "value": 5.4,
+      "countryCode": "IND",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2076,
+      "value": 3.44,
+      "countryCode": "IND",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2076,
+      "value": 2.79,
+      "countryCode": "IND",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2076,
+      "value": 2012,
+      "countryCode": "IND",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2076,
+      "value": 0.0,
+      "countryCode": "IND",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2026,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2026,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2026,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2026,
+      "value": 339,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2026,
+      "value": -3.0,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2031,
+      "value": 1.9,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2031,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2031,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2031,
+      "value": 345,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2031,
+      "value": -2.8,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2036,
+      "value": 1.8,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2036,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2036,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2036,
+      "value": 351,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2036,
+      "value": -2.5,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2041,
+      "value": 1.8,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2041,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2041,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2041,
+      "value": 357,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2041,
+      "value": -2.3,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2046,
+      "value": 1.7,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2046,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2046,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2046,
+      "value": 363,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2046,
+      "value": -2.0,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2051,
+      "value": 1.7,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2051,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2051,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2051,
+      "value": 369,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2051,
+      "value": -1.8,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2056,
+      "value": 1.6,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2056,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2056,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2056,
+      "value": 375,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2056,
+      "value": -1.5,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2061,
+      "value": 1.6,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2061,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2061,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2061,
+      "value": 381,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2061,
+      "value": -1.3,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2066,
+      "value": 1.5,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2066,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2066,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2066,
+      "value": 387,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2066,
+      "value": -1.0,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2071,
+      "value": 1.5,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2071,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2071,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2071,
+      "value": 393,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2071,
+      "value": -0.8,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2076,
+      "value": 1.5,
+      "countryCode": "USA",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2076,
+      "value": 2.0,
+      "countryCode": "USA",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2076,
+      "value": 4.0,
+      "countryCode": "USA",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2076,
+      "value": 399,
+      "countryCode": "USA",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2076,
+      "value": -0.5,
+      "countryCode": "USA",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2026,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2026,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2026,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2026,
+      "value": 1412,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2026,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2031,
+      "value": 4.8,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2031,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2031,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2031,
+      "value": 1405,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2031,
+      "value": 2.3,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2036,
+      "value": 4.5,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2036,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2036,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2036,
+      "value": 1397,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2036,
+      "value": 2.0,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2041,
+      "value": 4.2,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2041,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2041,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2041,
+      "value": 1389,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2041,
+      "value": 1.8,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2046,
+      "value": 4.0,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2046,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2046,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2046,
+      "value": 1381,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2046,
+      "value": 1.5,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2051,
+      "value": 3.8,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2051,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2051,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2051,
+      "value": 1373,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2051,
+      "value": 1.2,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2056,
+      "value": 3.5,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2056,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2056,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2056,
+      "value": 1365,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2056,
+      "value": 1.0,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2061,
+      "value": 3.3,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2061,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2061,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2061,
+      "value": 1357,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2061,
+      "value": 0.8,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2066,
+      "value": 3.2,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2066,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2066,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2066,
+      "value": 1349,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2066,
+      "value": 0.5,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2071,
+      "value": 3.0,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2071,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2071,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2071,
+      "value": 1341,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2071,
+      "value": 0.3,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2076,
+      "value": 3.0,
+      "countryCode": "CHN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2076,
+      "value": 2.5,
+      "countryCode": "CHN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2076,
+      "value": 5.0,
+      "countryCode": "CHN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2076,
+      "value": 1333,
+      "countryCode": "CHN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2076,
+      "value": 0.0,
+      "countryCode": "CHN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2026,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2026,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2026,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2026,
+      "value": 84,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2026,
+      "value": 7.0,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2031,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2031,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2031,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2031,
+      "value": 83,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2031,
+      "value": 6.8,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2036,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2036,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2036,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2036,
+      "value": 82,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2036,
+      "value": 6.5,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2041,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2041,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2041,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2041,
+      "value": 81,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2041,
+      "value": 6.3,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2046,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2046,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2046,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2046,
+      "value": 80,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2046,
+      "value": 6.0,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2051,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2051,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2051,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2051,
+      "value": 79,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2051,
+      "value": 5.8,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2056,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2056,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2056,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2056,
+      "value": 78,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2056,
+      "value": 5.5,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2061,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2061,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2061,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2061,
+      "value": 77,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2061,
+      "value": 5.3,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2066,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2066,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2066,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2066,
+      "value": 76,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2066,
+      "value": 5.0,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2071,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2071,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2071,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2071,
+      "value": 75,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2071,
+      "value": 4.8,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2076,
+      "value": 1.2,
+      "countryCode": "DEU",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2076,
+      "value": 1.8,
+      "countryCode": "DEU",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2076,
+      "value": 3.0,
+      "countryCode": "DEU",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2076,
+      "value": 74,
+      "countryCode": "DEU",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2076,
+      "value": 4.5,
+      "countryCode": "DEU",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2026,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2026,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2026,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2026,
+      "value": 123,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2026,
+      "value": 2.0,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2031,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2031,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2031,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2031,
+      "value": 122,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2031,
+      "value": 1.8,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2036,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2036,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2036,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2036,
+      "value": 121,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2036,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2041,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2041,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2041,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2041,
+      "value": 120,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2041,
+      "value": 1.3,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2046,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2046,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2046,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2046,
+      "value": 119,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2046,
+      "value": 1.0,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2051,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2051,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2051,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2051,
+      "value": 118,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2051,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2056,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2056,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2056,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2056,
+      "value": 117,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2056,
+      "value": 0.5,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2061,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2061,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2061,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2061,
+      "value": 116,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2061,
+      "value": 0.3,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2066,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2066,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2066,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2066,
+      "value": 115,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2066,
+      "value": 0.0,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2071,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2071,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2071,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2071,
+      "value": 114,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2071,
+      "value": -0.2,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2076,
+      "value": 0.8,
+      "countryCode": "JPN",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2076,
+      "value": 1.5,
+      "countryCode": "JPN",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2076,
+      "value": 2.5,
+      "countryCode": "JPN",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2076,
+      "value": 113,
+      "countryCode": "JPN",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2076,
+      "value": -0.5,
+      "countryCode": "JPN",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2026,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2026,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2026,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2026,
+      "value": 68,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2026,
+      "value": -1.5,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2031,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2031,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2031,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2031,
+      "value": 69,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2031,
+      "value": -1.3,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2036,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2036,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2036,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2036,
+      "value": 70,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2036,
+      "value": -1.0,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2041,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2041,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2041,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2041,
+      "value": 71,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2041,
+      "value": -0.8,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2046,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2046,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2046,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2046,
+      "value": 72,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2046,
+      "value": -0.5,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2051,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2051,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2051,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2051,
+      "value": 73,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2051,
+      "value": -0.3,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2056,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2056,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2056,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2056,
+      "value": 74,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2056,
+      "value": 0.0,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2061,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2061,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2061,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2061,
+      "value": 75,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2061,
+      "value": 0.2,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2066,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2066,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2066,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2066,
+      "value": 76,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2066,
+      "value": 0.5,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2071,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2071,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2071,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2071,
+      "value": 77,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2071,
+      "value": 0.8,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    },
+    {
+      "year": 2076,
+      "value": 1.8,
+      "countryCode": "GBR",
+      "indicatorId": "gdp_growth"
+    },
+    {
+      "year": 2076,
+      "value": 2.0,
+      "countryCode": "GBR",
+      "indicatorId": "inflation"
+    },
+    {
+      "year": 2076,
+      "value": 4.0,
+      "countryCode": "GBR",
+      "indicatorId": "unemployment"
+    },
+    {
+      "year": 2076,
+      "value": 78,
+      "countryCode": "GBR",
+      "indicatorId": "population"
+    },
+    {
+      "year": 2076,
+      "value": 1.0,
+      "countryCode": "GBR",
+      "indicatorId": "trade_balance"
+    }
+  ]
+}

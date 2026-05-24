@@ -1,0 +1,273 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System Tokens — Enterprise Dark Theme */
+:root {
+  /* Colors */
+  --bg-primary:   #0a0e1a;   /* deep navy black — main background */
+  --bg-secondary: #0f1629;   /* cards, panels */
+  --bg-tertiary:  #141d35;   /* borders, hover states */
+  --bg-elevated:  #1a2544;   /* chart backgrounds, active states */
+  
+  /* Accent */
+  --accent-cyan:    #00d4ff;
+  --accent-purple:  #7c3aed;
+  --accent-green:   #10b981;
+  --accent-red:     #ef4444;
+  --accent-amber:   #f59e0b;
+  
+  /* Text */
+  --text-primary:  #f1f5f9;
+  --text-secondary:#94a3b8;
+  --text-muted:    #475569;
+  
+  /* Borders */
+  --border:        #1e2d4a;
+  --border-glow:   rgba(0,212,255,0.15);
+  
+  /* Aliases for backward compatibility */
+  --bg-base:        var(--bg-primary);
+  --bg-card:        var(--bg-secondary);
+  --bg-card-hover:  var(--bg-tertiary);
+  --panel-hover:    var(--bg-elevated);
+  --border-subtle:  var(--border);
+  --border-accent:  var(--accent-purple);
+  --sidebar-bg:     var(--bg-primary);
+  --nav-panel-bg:   var(--bg-primary);
+}
+
+/* ── RESET & BASE ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  background-color: var(--bg-primary) !important;
+  min-height: 100vh;
+  width: 100%;
+  color: var(--text-primary);
+}
+
+/* ── TYPOGRAPHY ── */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+p, span, label, li {
+  color: var(--text-secondary);
+}
+
+a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+/* KPI values: tabular numbers */
+.kpi-value {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Labels: uppercase, wide letter-spacing */
+.kpi-label {
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10px;
+}
+
+/* ── CHART CARD STYLING ── */
+.chart-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  transition: border-color 0.2s;
+}
+.chart-card:hover {
+  border-color: #2d4a6e !important;
+}
+
+/* ── SCROLLBAR STYLING (enterprise dark) ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2d4a6e; }
+
+/* ── FOCUS STATES ── */
+button:focus { outline: none; }
+button:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
+}
+
+/* ── RESPONSIVE GRID FIX ── */
+@media (max-width: 900px) {
+  [style*="gridTemplateColumns: 1fr 1fr"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── CARD BASE STYLE ── */
+.card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+/* ── GLASSMORPHISM UTILITY ── */
+.glass {
+  background: rgba(15, 22, 41, 0.6);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+/* ── GRADIENT TEXT ── */
+.text-gradient-cyan-purple {
+  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-primary {
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--text-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── GLOW EFFECTS ── */
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+}
+
+.glow-purple {
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.2);
+}
+
+/* ── PILL BUTTON ── */
+.btn-pill {
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: 600;
+  font-size: 13px;
+  border: 1px solid var(--accent-cyan);
+  background: rgba(0, 212, 255, 0.1);
+  color: var(--accent-cyan);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-pill:hover {
+  background: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.3);
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  background: var(--sidebar-bg) !important;
+  border-right: 1px solid var(--border);
+  width: 220px;
+  flex-shrink: 0;
+}
+
+/* ── TOP HEADER ── */
+.top-header {
+  height: 56px;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* ── LIVE STATUS PILL ── */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.status-pill.live {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: var(--accent-green);
+}
+.status-pill.cached {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  color: var(--accent-amber);
+}
+
+/* ── CUSTOM OVERWRITES FOR DARK MODE ── */
+@layer base {
+  html { color-scheme: dark; }
+}
+
+/* Ensure dark backgrounds on common light-mode utility classes */
+.bg-white, .bg-gray-50, .bg-gray-100, .bg-slate-50 {
+  background-color: var(--bg-secondary) !important;
+}
+.text-black, .text-gray-900 {
+  color: var(--text-primary) !important;
+}
+.bg-gray-500 {
+  background-color: var(--text-muted) !important;
+}
+
+/* ── SECTION DIVIDER ── */
+.section-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 48px 0;
+}
+
+/* ── CHART CARD STYLING ── */
+.chart-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.chart-card-header {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.chart-card-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  margin-bottom: 20px;
+}
